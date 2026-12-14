@@ -1,0 +1,10 @@
+---
+- name: Install Git
+  hosts: web2
+  become: true
+  tasks:
+    - name: Install Git package
+      ansible.builtin.apt:
+        name: git
+        state: present
+
